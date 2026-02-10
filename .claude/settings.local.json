@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"from app.core.config import OPENAI_API_KEY; print\\(f''Key loaded: {bool\\(OPENAI_API_KEY\\)}''\\); print\\(f''Key prefix: {OPENAI_API_KEY[:8]}...'' if OPENAI_API_KEY else ''Key is EMPTY''\\)\")"
+    ]
+  }
+}
